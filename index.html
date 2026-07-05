@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>I'm Sorry ❤️</title>
+
+<meta name="theme-color"
+content="#111827">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+<div class="loaderBox">
+
+<div class="loaderHeart">
+❤️
+</div>
+
+<h2>
+Loading...
+</h2>
+
+<p>
+Please wait...
+</p>
+
+</div>
+
+</div>
+
+<!-- BACKGROUND -->
+
+<div id="rain"></div>
+
+<div id="fog"></div>
+
+<div id="particles"></div>
+
+<div id="heartsContainer"></div>
+
+<div id="petalsContainer"></div>
+
+<div id="sparkleContainer"></div>
+
+<!-- MUSIC -->
+
+<audio
+id="bgMusic"
+loop>
+
+<source
+src="song.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<button
+id="musicBtn">
+
+🎵
+
+</button>
+
+<!-- MAIN -->
+
+<div class="app">
+
+<header>
+
+<div class="logo">
+
+❤️
+
+</div>
+
+<h2>
+
+I'm Sorry...
+
+</h2>
+
+</header>
+
+<!-- PAGE 1 -->
+
+<section
+id="page1"
+class="page active">
+
+<div class="glass">
+
+<h1>
+
+Forgive Me...
+
+</h1>
+
+<p>
+
+I know I made mistakes.
+
+I never wanted to hurt you.
+
+Today I only want one thing...
+
+A chance to say
+
+I'm truly sorry.
+
+</p>
+
+<div class="heartbeat">
+
+❤️
+
+</div>
+
+<button
+class="nextBtn"
+data-next="page2">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+<!-- ===================================
+PAGE 2
+=================================== -->
+
+<section
+id="page2"
+class="page">
+
+<div class="glass">
+
+<h2>
+
+Please Read My Heart...
+
+</h2>
+
+<div class="letterBox">
+
+<p id="typingText"></p>
+
+</div>
+
+<button
+class="nextBtn"
+data-next="page3">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================
+PAGE 3
+=================================== -->
+
+<section
+id="page3"
+class="page">
+
+<div class="glass">
+
+<h2>
+
+Our Beautiful Memories ❤️
+
+</h2>
+
+<p>
+
+Every picture reminds me
+
+how lucky I was
+
+to have you.
+
+</p>
+
+<div class="gallery">
+
+<button
+id="prevPhoto"
+class="galleryBtn">
+
+❮
+
+</button>
+
+<div class="galleryFrame">
+
+<img
+id="galleryImage"
+src="photo1.jpg"
+alt="Memory">
+
+</div>
+
+<button
+id="nextPhoto"
+class="galleryBtn">
+
+❯
+
+</button>
+
+</div>
+
+<div class="galleryCounter">
+
+<span id="photoCount">
+
+1 / 5
+
+</span>
+
+</div>
+
+<button
+class="nextBtn"
+data-next="page4">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================
+PAGE 4
+=================================== -->
+
+<section
+id="page4"
+class="page">
+
+<div class="glass">
+
+<h2>
+
+I'm Truly Sorry...
+
+</h2>
+
+<p>
+
+I know
+
+I cannot change
+
+the past.
+
+But I can promise
+
+to become
+
+a better person.
+
+Every single day.
+
+For you...
+
+For us...
+
+</p>
+
+<div class="heartbeat">
+
+💖
+
+</div>
+
+<button
+class="nextBtn"
+data-next="page5">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+<!-- ===================================
+PAGE 5
+=================================== -->
+
+<section
+id="page5"
+class="page">
+
+<div class="glass">
+
+<h2>
+
+One Last Thing...
+
+</h2>
+
+<p class="finalText">
+
+Jan...
+
+Main tumse bohot pyar karta hoon.
+
+Tumhe khone se bohot darta hoon.
+
+Mujhe tumhari bohot zyada zarurat hai.
+
+Main tumhare baghair ek pal bhi
+
+reh nahi sakta.
+
+Agar mumkin ho...
+
+to mujhe maaf kar dena.
+
+Main wada karta hoon
+
+ke har din pehle se behtar insaan
+
+banne ki koshish karunga.
+
+</p>
+
+<div class="finalHeart">
+
+❤️
+
+</div>
+
+<button
+class="nextBtn"
+data-next="page6">
+
+Last Page
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================
+PAGE 6
+=================================== -->
+
+<section
+id="page6"
+class="page">
+
+<div class="glass">
+
+<h1>
+
+Thank You ❤️
+
+</h1>
+
+<p>
+
+Agar tum yahan tak aa gayi ho...
+
+to sirf itna kehna chahta hoon...
+
+Thank You.
+
+Meri baat sunne ke liye...
+
+Meri feelings ko waqt dene ke liye...
+
+Aur meri zindagi ka
+
+sabse khoobsurat hissa
+
+banne ke liye.
+
+I Love You Forever ❤️
+
+</p>
+
+<div class="endButtons">
+
+<button id="restartBtn">
+
+Read Again ❤️
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- ==========================
+FOOTER
+========================== -->
+
+<footer>
+
+<div class="footerContent">
+
+<h3>
+
+Made by Waleed ❤️
+
+</h3>
+
+<p>
+
+Every heartbeat still whispers your name.
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
